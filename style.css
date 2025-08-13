@@ -1,0 +1,121 @@
+
+html, body {
+  min-height: 100%;
+  width: 100%;
+  
+}
+body{
+  
+  /* background: url("https://png.pngtree.com/thumb_back/fh260/background/20240102/pngtree-glowing-watercolor-texture-with-a-light-orange-gradient-image_13811322.png") !important; */
+    background-image:  url("images/background-image.png") !important; 
+  background-repeat: no-repeat!important;
+  background-size: cover !important;;
+  margin: 0;
+  color: #ff7b00;
+}
+.bg-orange{
+  background-color: #ff7b00 !important;
+}
+.card-body{
+  background-color: #f9e5ae;
+  border: 2px solid #ff7b00;
+  color: white;
+}
+.main-box {
+  max-width: 300px;
+  min-height: 60%;
+  margin: 50px auto;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.15); /* translucent white */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* soft white border */
+  border-radius: 12px;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+  backdrop-filter: blur(12px); /* main blur */
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.modal-header,.modal-content,
+.modal-body,
+.modal-footer {
+  background-color: #ffe8ad !important;
+  color: #ff7b00 !important;
+}
+.btn-close{
+  color: #ff7b00;
+
+}
+
+.btn{
+  background-color:#ff7b00;
+  color: white;
+  
+  
+}
+.form-class {
+  background-color: #f9e2a4 !important;
+  color: #ff7b00;
+  border: 2px solid #ff7b00;
+  padding: 40px;
+  border-radius: 8px;
+}
+
+#submit{
+  margin-left: 110px;
+  margin-right: 10px;
+
+}
+form input{
+  border:  1px solid#ff7b00;
+  
+  background-color: #f9e5ae;
+}
+
+
+.task-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+  margin: 10px;
+}
+
+.task-item {
+  /* min-width: 60%; */
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0;
+  border-radius: 8px;
+  color: #ff7b00;
+  font-weight: 500;
+  overflow: hidden;
+}
+
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+.task-header:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.task-body {
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.05);
+  font-weight: normal;
+}
+
+#title, #desc{
+  background-color: #f9e5ae;
+  border: 1px solid #ff7b00;
+}
+.btn-lg{
+  background-color: #ff7b00;
+  color: white;
+}
